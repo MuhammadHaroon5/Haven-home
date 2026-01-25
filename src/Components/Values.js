@@ -3,7 +3,7 @@ import { useState } from "react";
 import "../App.css";
 
 function Values() {
-  const [showTxt, setshowTxt] = useState("↓");
+  const showTxt = "↓";
   const showText = id => {
     const text = document.getElementById(id)
     text.classList.toggle("show")
