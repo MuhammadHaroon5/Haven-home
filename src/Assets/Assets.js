@@ -1,4 +1,13 @@
-// Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem, ratione.
+import r1 from './residence-pic1.jpg'
+import r2 from './residence-pic2.jpg'
+import r3 from './residence-pic3.jpg'
+import r4 from './residence-pic4.jpg'
+import r5 from './residence-pic5.jpg'
+import r6 from './residence-pic6.jpg'
+import r7 from './residence-pic7.jpg'
+import r8 from './residence-pic8.jpg'
+import r9 from './residence-pic9.jpg'
+import r10 from './residence-pic10.jpg'
 
 const data = [
     {
@@ -6,70 +15,70 @@ const data = [
         price:"89,999",
         homeName:"Lorem ipsum House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic: "../images/ResidencesPic (1).jpg"
+        homePic: r1
     },
     {
         id:"image2",
         price:"199,999",
         homeName:"Dolourr sit House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (2).jpg"
+        homePic:r2
     },
     {
         id:"image3",
         price:"66,999",
         homeName:"Amet consectetion House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (3).jpg"
+        homePic:r3
     },
     {
         id:"image4",
         price:"55,999",
         homeName:"Tur ratione House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (4).jpg"
+        homePic:r4
     },
     {
         id:"image5",
         price:"40,999",
         homeName:"Lormatic ipsu House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (5).jpg"
+        homePic:r5
     },
     {
         id:"image6",
         price:"13,999",
         homeName:"Ratione House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (6).jpg"
+        homePic:r6
     },
     {
         id:"image7",
         price:"54,999",
         homeName:"Ipsum dolo House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (7).jpg"
+        homePic:r7
     },
     {
         id:"image8",
         price:"76,999",
         homeName:"Lior sit House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (8).jpg"
+        homePic:r8
     },
     {
         id:"image9",
         price:"100,999",
         homeName:"Sit amet House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (9).jpg"
+        homePic:r9
     },
     {
         id:"image10",
         price:"199,999",
         homeName:"Lamet consect House",
         homeAddress:"Lorem ipsum dolor sit amet consectetur ratione. Sol #5453",
-        homePic:"../images/ResidencesPic (10).jpg"
+        homePic:r10
     }
 ]
 

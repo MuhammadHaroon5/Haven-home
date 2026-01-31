@@ -1,3 +1,44 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer utilities {
+
+  * {
+    scroll-behavior: smooth;
+  }
+
+  ::-webkit-scrollbar{
+    width: 0;
+  }
+
+  .home {
+    animation: home 2s ease;
+  }
+
+  .swiper {
+    animation: swiper 20s linear infinite;
+  }
+
+  .swiper:hover{
+    animation-play-state: paused;
+  }
+
+  @keyframes home {
+    from {
+      transform: scale(0.8);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes swiper {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
